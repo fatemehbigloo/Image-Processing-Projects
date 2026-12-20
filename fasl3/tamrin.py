@@ -1,0 +1,32 @@
+#========================tamrin1=============================================
+import cv2
+
+img = cv2.imread("image.jpg")
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+cv2.imwrite("gray.jpg", gray)
+cv2.imshow("Gray Image", gray)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+#========================tamrin2=============================================
+img = cv2.imread("image.jpg")
+resized = cv2.resize(img, (400, 400))
+crop = resized[100:300, 100:300]
+cv2.imshow("Crop Result", crop)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+#========================tamrin3=============================================
+img = cv2.imread("image.jpg")
+blur = cv2.GaussianBlur(img, (5, 5), 0)
+cv2.imshow("Blur", blur)
+edges = cv2.Canny(img, 100, 200)
+cv2.imshow("Edges", edges)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+#==============================================================================
+img = cv2.imread("image.jpg")
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+_, thresh = cv2.threshold(gray, 127, 255, cv2.THRESH_BINARY)
+cv2.imshow("Threshold Result", thresh)
+cv2.waitKey(0)
+cv2.destroyAllWindows()

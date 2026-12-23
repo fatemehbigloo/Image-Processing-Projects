@@ -1,0 +1,7 @@
+Industrial Inspection Report
+-------=======()=======------
+Total Images: 100
+Normal Images: 50
+Defective Images: 50
+Model Accuracy: 100.0%
+New Piece Result: Defective

@@ -1,4 +1,4 @@
-# ===========================================chalesh1=================================
+# # ===========================================chalesh1=================================
 # def calculate_status(score):
 #     if score >= 17:
 #         return "عالی"
@@ -55,23 +55,24 @@
 #     print("تعداد اعداد فرد:", result["odd_count"])
 #     print("بزرگترین عدد:", result["max_value"])
 # else:
-#     print("هیچ عددی وارد نشده است.")def analyze_numbers(num_list):
-#     even_count = 0
-#     odd_count = 0
-#     max_value = num_list[0]
-#     for num in num_list:
-#         if num % 2 == 0:
-#             even_count += 1
-#         else:
-#             odd_count += 1
-#         if num > max_value:
-#             max_value = num
-#     result = {
-#         "even_count": even_count,
-#         "odd_count": odd_count,
-#         "max_value": max_value
-#     }
-#     return result
+#     print("هیچ عددی وارد نشده است.")
+#     def analyze_numbers(num_list):
+#         even_count = 0
+#         odd_count = 0
+#         max_value = num_list[0]
+#         for num in num_list:
+#             if num % 2 == 0:
+#                 even_count += 1
+#             else:
+#                 odd_count += 1
+#             if num > max_value:
+#                 max_value = num
+#         result = {
+#             "even_count": even_count,
+#             "odd_count": odd_count,
+#             "max_value": max_value
+#         }
+#         return result
 # numbers = []
 # while True:
 #     num = int(input("یک عدد وارد کنید (برای پایان 0): "))
@@ -86,7 +87,6 @@
 # else:
 #     print("هیچ عددی وارد نشده است.")
 
-# ساخت فایل ورودی
 #=====================================chalesh3==========================================
 # with open("raw_data.txt", "w") as file:
 #     file.write("5\n")

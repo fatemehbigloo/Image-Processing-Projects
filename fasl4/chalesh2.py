@@ -5,10 +5,6 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import confusion_matrix
 
-# ساخت داده‌ها با دو ویژگی در مقیاس‌های متفاوت
-# ویژگی اول: مقادیر بین 100 تا 2000
-# ویژگی دوم: مقادیر بین 0 تا 1
-
 X = np.array([
     [100, 0.1],
     [200, 0.2],
@@ -24,10 +20,6 @@ X = np.array([
     [2000, 1.0]
 ])
 
-# برچسب‌ها
-# 0 = class1
-# 1 =  class2
-
 y = np.array([
     0, 0, 0, 0, 0, 0,
     1, 1, 1, 1, 1, 1
@@ -42,7 +34,6 @@ scaler = StandardScaler()
 X_train_scaled = scaler.fit_transform(X_train)
 X_test_scaled = scaler.transform(X_test)
 
-# regresion
 model = LogisticRegression()
 model.fit(X_train_scaled, y_train)
 y_pred = model.predict(X_test_scaled)
